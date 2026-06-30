@@ -37,8 +37,8 @@ for line in raw_lines:
         continue
 
 # Opens a clean output text file and writes the working links out
-    with open("clean_links_file", "w", encoding="utf-8") as clean_file:
-        for line in working_links:
-            clean_file.write(line + "\n")
+with open("clean_links_file.txt", "w", encoding="utf-8") as clean_file:
+    for line in working_links:
+        clean_file.write(line + "\n")
 
 print("Links processed successfully! - ZeaJ")
